@@ -8,8 +8,12 @@ export const routes: Routes = [
         path: '', component: Home, pathMatch: 'full'
     },
     {
-        path: 'mfe1',  loadComponent: () =>
-            loadRemoteModule('mfe1', './Component').then((m) => m.App),
+        path: 'mfe1',  loadChildren: () =>
+            loadRemoteModule('mfe1', './routes').then((m) => m.routes),
+    },
+    {
+        path: 'mfe2',  loadChildren: () =>
+            loadRemoteModule('mfe2', './routes').then((m) => m.routes),
     },
         {
             path: '**',

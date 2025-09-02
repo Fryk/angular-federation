@@ -313,7 +313,7 @@
             },
             "development": {
               "buildTarget": "mfe2:esbuild:development",
-              "port": 4201
+              "port": 4202
             }
           },
           "defaultConfiguration": "development"
